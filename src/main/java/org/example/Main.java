@@ -10,5 +10,9 @@ public class Main {
         myDoctor.name = "Alejandro López";
         myDoctor.showName();
 
+        Doctor myDoctor2 = new Doctor("Milton Munoz");
+        myDoctor2.name = "Esteban Mendez";
+        myDoctor2.showName();
+
     }
 }
