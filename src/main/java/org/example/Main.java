@@ -1,7 +1,7 @@
 package org.example;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import static org.example.ui.UIMenu.*;
+
 public class Main {
 
     public static void main(String[] args) {
@@ -9,10 +9,14 @@ public class Main {
         Doctor myDoctor = new Doctor();
         myDoctor.name = "Alejandro López";
         myDoctor.showName();
+        myDoctor.showId();
+        System.out.println(Doctor.id);
 
-        Doctor myDoctor2 = new Doctor("Milton Munoz");
-        myDoctor2.name = "Esteban Mendez";
-        myDoctor2.showName();
+        Doctor mYDoctorAnn = new Doctor();
+        myDoctor.showId();
+        System.out.println(Doctor.id);
 
+       showMenu();
     }
+
 }
